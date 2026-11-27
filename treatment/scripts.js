@@ -1,5 +1,5 @@
 
-const headings = document.querySelectorAll("h2");
+const headings = document.querySelectorAll("p");
 
 let japaneseVoice = null;
 
